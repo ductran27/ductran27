@@ -7,14 +7,14 @@
   "papers": "50+",
   "repositories": 42,
   "github": {
-    "commits": 6615,
+    "commits": 6623,
     "stars": 72,
     "repos": 14,
     "followers": 20,
     "languages": [
       [
         "Python",
-        74.8,
+        74.6,
         "#3572A5"
       ],
       [
@@ -39,7 +39,7 @@
       ],
       [
         "Other",
-        2.5,
+        2.7,
         "#8b949e"
       ]
     ]
