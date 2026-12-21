@@ -1,25 +1,25 @@
 {
   "scholar": {
-    "citations": 1878,
+    "citations": 1881,
     "h_index": 21,
     "i10_index": 31
   },
   "papers": "50+",
   "repositories": 42,
   "github": {
-    "commits": 6431,
+    "commits": 6434,
     "stars": 77,
     "repos": 15,
     "followers": 20,
     "languages": [
       [
         "Python",
-        70.6,
+        70.4,
         "#3572A5"
       ],
       [
         "Swift",
-        10.5,
+        10.7,
         "#F05138"
       ],
       [
@@ -29,7 +29,7 @@
       ],
       [
         "HTML",
-        6.1,
+        6.0,
         "#e34c26"
       ],
       [
@@ -39,7 +39,7 @@
       ],
       [
         "Other",
-        2.4,
+        2.5,
         "#8b949e"
       ]
     ]
