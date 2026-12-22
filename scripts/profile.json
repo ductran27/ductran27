@@ -1,45 +1,45 @@
 {
   "scholar": {
-    "citations": 1881,
+    "citations": 1883,
     "h_index": 21,
     "i10_index": 31
   },
   "papers": "50+",
   "repositories": 42,
   "github": {
-    "commits": 6438,
-    "stars": 77,
-    "repos": 15,
+    "commits": 6441,
+    "stars": 75,
+    "repos": 14,
     "followers": 20,
     "languages": [
       [
         "Python",
-        70.4,
+        74.7,
         "#3572A5"
       ],
       [
         "Swift",
-        10.7,
+        11.4,
         "#F05138"
       ],
       [
         "Rust",
-        6.4,
+        6.8,
         "#dea584"
       ],
       [
-        "HTML",
-        6.0,
-        "#e34c26"
-      ],
-      [
         "Shell",
-        4.0,
+        4.2,
         "#89e051"
       ],
       [
+        "JavaScript",
+        0.9,
+        "#f1e05a"
+      ],
+      [
         "Other",
-        2.5,
+        2.0,
         "#8b949e"
       ]
     ]
